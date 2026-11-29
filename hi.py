@@ -1,1 +1,2 @@
-import randint from random
+def hi():
+    print("hello world")
